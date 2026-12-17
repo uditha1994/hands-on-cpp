@@ -35,7 +35,7 @@ The messages below are real g++ 13 messages, sometimes shortened. Other compiler
 | `missing terminating " character` | a string with no closing quote | add the closing `"` |
 | `'else' without a previous 'if'` | a stray `;` after `if (...)`, or braces in the wrong place | remove the semicolon; add braces |
 | `no match for 'operator<<' (operand types are 'std::istream' ...)` | `cin << x` instead of `cin >> x` (or printing something cout cannot print, such as a struct) | use `>>` with `cin`; print struct members one by one |
-| `conversion from 'double' to non-scalar type 'std::string' requested` | assigning a number to a string | use `to_string(x)` |
+| `conversion from 'double' to non-scalar type 'std::string' requested` | initialising a string with a number, as in `string s = 3.5;` | use `to_string(x)` |
 | `invalid conversion from 'const char*' to 'int'` | assigning text such as `"5"` to an int | use `5`, or `stoi("5")` |
 | `too few arguments to function 'int add(int, int)'` | a call with the wrong number of arguments | match the call to the parameter list |
 | `assignment of read-only variable 'MAX'` | changing a `const` | do not change constants; use a normal variable if it must change |

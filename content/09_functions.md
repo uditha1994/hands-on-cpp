@@ -49,7 +49,7 @@ double calculateTotal(double unitPrice, int qty) {   //@ return type, name, para
 | **Body** | `{ ... }` | The statements that do the work |
 | **return statement** | `return total;` | Ends the function and sends a value back to the caller |
 
-The first line, `double calculateTotal(double unitPrice, int qty)`, is called the function's **header** or **signature**.
+The first line, `double calculateTotal(double unitPrice, int qty)`, is called the function's **header**. The name together with the parameter types is the function's **signature**.
 
 ## Calling a function
 
@@ -503,7 +503,7 @@ double average(int a, int b);
 double average(int x, int y) { return (x + y) / 2; }
 ```
 ---solution
-1. `addTax` returns `int`, so the double result is **truncated**: 100 becomes 118, but 99.99 becomes 117 instead of 117.99. The return type should be `double`.
+1. `addTax` returns `int`, so the double result is **truncated**: 100 becomes 118, but 99.99 becomes 117 instead of about 117.99. The return type should be `double`.
 2. `greet` is `void`, so it cannot return a value. Either make it return `string`, or print the greeting inside.
 3. `maxOf` has no `return` when `a <= b`. That is undefined behaviour; add `return b;` at the end.
 4. `average` compiles (parameter names may differ between prototype and definition), but `(x + y) / 2` is **integer division**. It should be `(x + y) / 2.0`.

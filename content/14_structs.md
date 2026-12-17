@@ -33,7 +33,7 @@ struct Product {          //@ a new type called Product
 This does not create any product yet. It is a **blueprint**: a description of what every `Product` will contain. Now `Product` is a type, just like `int` or `string`, and you can make variables of it.
 
 :::watch
-The semicolon after the closing brace of a struct definition is required. Forgetting it gives confusing error messages that point at the **next** line of code, often the start of `main`.
+The semicolon after the closing brace of a struct definition is required. Modern g++ usually says `expected ';' after struct definition`, but some compilers give confusing messages that point at the **next** line of code, often the start of `main`.
 :::
 
 ## Creating and using struct variables
@@ -388,7 +388,7 @@ Low? true
 Look familiar? `oil.sell(5)` is the same shape as `name.length()` and `prices.push_back(9)`. That is because `string` and `vector` are themselves types built this way, with data and member functions together.
 
 :::industry
-This is the doorway to **object-oriented programming** (OOP). In C++, a `class` is almost exactly a `struct`; the only difference is that members of a `class` are **private** by default, so outside code cannot touch the data directly and must go through member functions. That idea, called **encapsulation**, is how large programs protect their data. For example, `sell` above refuses impossible sales, but nothing currently stops someone writing `oil.stock = -50;` directly. Classes fix that. They are the main topic of the next programming course you take.
+This is the doorway to **object-oriented programming** (OOP). In C++, a `class` is almost exactly a `struct`; the main difference is that members of a `class` are **private** by default, so outside code cannot touch the data directly and must go through member functions. That idea, called **encapsulation**, is how large programs protect their data. For example, `sell` above refuses impossible sales, but nothing currently stops someone writing `oil.stock = -50;` directly. Classes fix that. They are the main topic of the next programming course you take.
 :::
 
 :::compiler

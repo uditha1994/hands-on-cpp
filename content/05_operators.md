@@ -12,7 +12,7 @@ Ruwan: Your program says 5 kilos of sugar shared between 2 customers is 2 kilos 
 
 Amaya: What? 5 divided by 2 is 2.5!
 
-Nuwan: Not in C++. Not when both numbers are integers. Welcome to the most famous trap in beginner programming. Sit down, this chapter will save you a lot of embarrassment.
+Nuwan: Not in C++, when both numbers are integers. It is one of the classic beginner traps. Let's look at how C++ really does arithmetic.
 :::
 
 ## Expressions, operators and operands
@@ -115,7 +115,7 @@ Q: Why does C++ do integer division at all? It seems like a trap.
 A: Because it is genuinely useful. "How many full boxes of 12 can I fill with 100 eggs?" is `100 / 12`, which is 8. Integer division is fast and exact, and it is exactly what you need for counting whole things. The trap is only forgetting which kind you are getting.
 
 Q: What happens if I divide by zero?
-A: For integers, dividing by zero is **undefined behaviour**. Usually the program crashes immediately. For doubles, the IEEE 754 rules apply: `1.0 / 0.0` gives `inf` (infinity) and `0.0 / 0.0` gives `nan` (not a number). Either way, the answer is useless, so check that a divisor is not zero before you divide. You will learn how with `if` in Chapter 7.
+A: For integers, dividing by zero is **undefined behaviour**. On many systems the program crashes immediately; on others it quietly produces a meaningless number. For doubles, the IEEE 754 rules apply: `1.0 / 0.0` gives `inf` (infinity) and `0.0 / 0.0` gives `nan` (not a number). Either way, the answer is useless, so check that a divisor is not zero before you divide. You will learn how with `if` in Chapter 7.
 :::
 
 ## The modulus operator: %
@@ -228,7 +228,7 @@ Assignment is **right to left**: `a = b = 0;` means `a = (b = 0);`, so both beco
 :::brain
 What is `9 / 2 * 2.0`? And `2.0 * 9 / 2`? Same numbers, same operators, different order. Work both out carefully, remembering integer division. Then check with a compiler.
 ---solution
-`9 / 2 * 2.0` is `(9 / 2) * 2.0`. `9 / 2` is integer division, giving 4, so the result is **8**. `2.0 * 9 / 2` is `(2.0 * 9) / 2` = `18.0 / 2` = **9**. Order of evaluation changes whether integer division happens at all.
+`9 / 2 * 2.0` is `(9 / 2) * 2.0`. `9 / 2` is integer division, giving 4, so the result is **8**. `2.0 * 9 / 2` is `(2.0 * 9) / 2` = `18.0 / 2` = **9**. The grouping decides whether integer division happens at all.
 :::
 
 ### Use parentheses on purpose
@@ -355,7 +355,7 @@ For anything beyond basic arithmetic, `#include <cmath>`:
 | `floor(x)` | round down | `floor(4.9)` | `4` |
 | `fmod(x, y)` | remainder for doubles | `fmod(7.5, 2)` | `1.5` |
 
-These all return `double`. If you need an `int`, convert the result, for example `static_cast<int>(round(x))`.
+With `double` arguments, these return a `double` (`abs` of an `int` gives an `int`). If you need an `int`, convert the result, for example `static_cast<int>(round(x))`.
 
 :::watch
 There is no `^` power operator in C++. `2 ^ 3` compiles, but `^` means **bitwise exclusive OR**, so `2 ^ 3` is 1, not 8. Use `pow(2, 3)`, or simply `2 * 2 * 2`.
@@ -431,7 +431,7 @@ The trick `ceil(fare / 10) * 10` is worth remembering: divide by 10, round up, m
 :::brain
 What does this program charge for a trip of 0.5 km? Is that correct? What would you need to add to handle short trips properly? (You will be able to write the fix after Chapter 7.)
 ---solution
-`extraKm` becomes −0.5, so the program **subtracts** Rs. 40 from the base fare and charges Rs. 60. That is a logic error: a trip shorter than 1 km should cost the full base fare. The fix is a decision: if `km` is less than 1, treat `extraKm` as 0. Testing with small, zero and unusual values is how you find bugs like this.
+`extraKm` becomes −0.5, so the program **subtracts** Rs. 40 from the base fare and, with no waiting time, charges Rs. 60. That is a logic error: a trip shorter than 1 km should cost the full base fare. The fix is a decision: if `km` is less than 1, treat `extraKm` as 0. Testing with small, zero and unusual values is how you find bugs like this.
 :::
 
 :::compiler

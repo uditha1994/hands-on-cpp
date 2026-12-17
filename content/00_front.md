@@ -8,7 +8,7 @@ tagline: Read this first. It will save you time later.
 
 ## Your brain on code
 
-Let's be honest. Your brain is not built to remember things just because you read them once. It is built to remember things that feel **important**, **surprising** or **useful right now**. A tiger in the jungle? Your brain remembers. A table of data types on page 47? Your brain politely ignores it.
+Your brain does not remember things just because you read them once. It holds on to things that feel **important**, **surprising** or **useful right now**. A table of data types on page 47 is none of those, so it fades quickly.
 
 So this book does not just *tell* you things. It makes you **think**, **predict**, **type**, **break** and **fix**. That is how real programmers learn, and it is how you will learn too.
 
@@ -22,7 +22,7 @@ Here is what you will see on almost every page:
 | **Be the Compiler** | Code with mistakes in it | Find what the compiler would complain about. |
 | **Watch it!** | A common trap | Read it twice. These are the mistakes everyone makes. |
 | **There are no Dumb Questions** | Questions students really ask | Read them, even if you think you know the answer. |
-| **Under the hood** | What the computer is really doing | Optional on the first read, gold on the second. |
+| **Under the hood** | What the computer is really doing | Optional on the first read. Worth coming back to. |
 | **From the real world** | How professionals use this | Shows you why the topic matters in a real job. |
 | **Quick Check** | A few multiple choice questions | Answer before you look. Wrong answers teach you the most. |
 | **Lab** | A bigger hands-on task | Do it at the computer. This is where the learning sticks. |

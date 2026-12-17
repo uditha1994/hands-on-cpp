@@ -8,9 +8,9 @@ learn: write linear search and binary search; explain why binary search needs so
 ## Where is the soap?
 
 :::story
-Ruwan: I have 2,000 product codes now. When a customer asks for one, your program checks them one by one. It's fast now, but my nephew says a supermarket has 50,000.
+Ruwan: I have 2,000 product codes now. When a customer asks for one, your program checks them one by one. It's fast enough today, but the supermarket in town has 50,000 products. What if I grow that big?
 
-Nuwan: Your nephew is right to worry. Checking one by one is called **linear search**. There is a much faster way, but only if the codes are **sorted**. So today we learn both: how to search, and how to sort.
+Nuwan: Then checking one by one starts to hurt. That method is called **linear search**. There is a much faster way, but only if the codes are **sorted**. So today we learn both: how to search, and how to sort.
 
 Amaya: Is this the Big-O thing again?
 

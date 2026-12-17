@@ -33,7 +33,7 @@ To make sure every compiler understands the language the same way, C++ is define
 | C++17 | 2017 | Structured bindings, `std::optional`, the filesystem library |
 | C++20 | 2020 | Concepts, modules, ranges, coroutines |
 | C++23 | 2024 (published) | Many library improvements |
-| C++26 | Next | The next standard, currently on its way through the ISO process |
+| C++26 | 2026 (expected) | Static reflection, contracts and more |
 
 This book uses **C++17**. It is supported by every modern compiler and covers everything a beginner needs. Everything you learn here still works in the newer standards.
 
@@ -130,7 +130,7 @@ On Windows the second command is usually `hello.exe` or `.\hello`. If you are us
 The terminal output above shows the commands you type at the `$` prompt. In most of this book, the terminal boxes only show what the **program** prints, with the keyboard input that the user types shown <span class="typed">like this</span>.
 :::
 
-You just wrote a program. Five lines, and every one of them matters. Let's take it apart.
+You just wrote a program. Six short lines, and every one of them matters. Let's take it apart.
 
 ## Inside the program, line by line
 
@@ -214,9 +214,13 @@ int items = 3;  // a comment can also sit at the end of a line
 Good comments explain **why**, not **what**. The code already says what it does.
 
 ```cpp check
-int count = 0;
-count = count + 1;   // add 1 to count   (useless: the code already says this)
-count = count + 1;   // the first customer is always free, so start at 1  (useful: explains a reason)
+double total = 1000;
+
+// Not helpful: it repeats what the code already says
+total = total * 1.1;   // multiply total by 1.1
+
+// Helpful: it explains the reason
+total = total * 1.1;   // add the 10% delivery charge
 ```
 
 ## Printing with cout
@@ -403,12 +407,12 @@ Q: I fixed one error and now there are five new ones. What happened?
 A: Usually nothing bad. One mistake, like a missing brace, can confuse the compiler about everything that follows. The general rule is: **fix the first error first**, recompile, and repeat. Many of the later errors disappear on their own.
 
 Q: What are warnings?
-A: Warnings mean "this is legal C++, but it looks suspicious". The program still compiles. Treat warnings as early bug reports. The `-Wall` option turns most of the useful ones on. Professional teams often compile with warnings treated as errors.
+A: Warnings mean "this is legal C++, but it looks suspicious". The program still compiles. Treat warnings as early bug reports. The `-Wall` option turns on many of the useful ones, and `-Wextra` adds more. Professional teams often compile with warnings treated as errors.
 :::
 
 ### A simple debugging routine
 
-When your program does not work, panic is optional. Follow these steps:
+When your program does not work, do not panic. Work through these steps:
 
 1. **Read the first error message slowly.** Note the line number.
 2. **Look at that line and the line above it.** Check semicolons, braces, quotes and spelling.

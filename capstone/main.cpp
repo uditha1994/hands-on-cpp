@@ -34,8 +34,8 @@ void searchProducts(const vector<Product> &items) {
 void addProduct(vector<Product> &items) {
     Product p;
     p.code = readLine("New code: ");
-    if (p.code.empty() || findByCode(items, p.code) != -1) {
-        cout << "That code is empty or already used." << endl;
+    if (p.code.empty() || p.code.find(',') != string::npos || findByCode(items, p.code) != -1) {
+        cout << "That code is empty, contains a comma or is already used." << endl;
         return;
     }
     p.name = readLine("Name: ");

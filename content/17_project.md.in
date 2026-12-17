@@ -8,11 +8,11 @@ learn: split a program into header and source files; use include guards; compile
 ## Opening day
 
 :::story
-Ruwan: So, child. Seventeen weeks. Is my program ready?
+Ruwan: So, Amaya. Seventeen weeks. Is my program ready?
 
 Amaya: Almost, Uncle. It can remember your products, record sales, warn you about low stock and save everything to a file. But it is one huge file now. 600 lines.
 
-Nuwan: Then let's do what real teams do. Split it into modules, each with one job, test it, and ship it. Today you stop writing exercises and start writing **software**.
+Nuwan: Then let's do what real teams do. Split it into modules, each with one job, test it, and ship it.
 :::
 
 ## Why split a program into files?
@@ -181,6 +181,8 @@ int main() {
 ```output
 All tests passed.
 ```
+
+Comparing doubles with `==` is safe here only because every value in these tests is a whole number that a `double` stores exactly. For general results, compare with a tolerance as in Chapter 6.
 
 If a test fails, you see something like `Assertion 'applyDiscount(1000, 0) == 1000' failed`, with the file and line number. Assertions are for catching **programmer mistakes**, not for handling bad user input: they can be switched off for release builds by defining `NDEBUG`. For user input, use the validation loops from Chapter 8.
 
@@ -378,7 +380,7 @@ O001,3,2070.00
 Run it again, and all five products are still there. Ruwan Stores finally has a memory.
 
 :::story
-Ruwan: *(scrolling through the low stock report)* It told me the oil is low before I even noticed. Very good, child. Very good.
+Ruwan: *(scrolling through the low stock report)* It told me the oil is low before I even noticed. Very good, Amaya. Very good.
 
 Amaya: And next I can add receipts, daily totals, customer points...
 

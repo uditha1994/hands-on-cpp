@@ -389,8 +389,8 @@ using namespace std;
 int main() {
     int a[6] = {1, 2, 3, 4, 5, 6};
     int n = 6;
-    for (int left = 0, right = n - 1; left < right; left++, right--) {
-        swap(a[left], a[right]);          //@ std::swap from <utility>
+    for (int i = 0, j = n - 1; i < j; i++, j--) {   //@ i moves right, j moves left
+        swap(a[i], a[j]);                  //@ std::swap from <utility>
     }
     for (int x : a) cout << x << " ";
     cout << endl;
