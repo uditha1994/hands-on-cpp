@@ -2,6 +2,12 @@
 
 All notable changes to this book are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- `npm ci` no longer fails on a mismatched `playwright-core` entry in `package-lock.json`.
+
 ## [1.0.0] - 2026-11-17
 
 ### Added
