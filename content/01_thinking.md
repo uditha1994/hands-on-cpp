@@ -43,7 +43,7 @@ Here is one attempt:
 7. Remove the tea bag
 ```
 
-Looks fine? A real robot might still get stuck. What if the kettle is already full? What if there is no tea bag? What is a "cup"? Programmers spend a lot of their time thinking about exactly these kinds of questions. They are called **edge cases**, and good programmers love finding them.
+Looks fine? A real robot might still get stuck. What if the kettle is already full? What if there is no tea bag? What is a "cup"? Programmers spend a lot of their time thinking about exactly these kinds of questions. They are called **edge cases**, and good programmers go looking for them on purpose.
 
 :::nodumb
 Q: If computers are so "stupid", why are they so useful?
@@ -180,7 +180,7 @@ END
 ```
 
 :::watch
-Indentation matters for humans, even though it does not matter to a pseudocode "compiler" (there isn't one). Indent the steps inside an `IF` or a loop. When you see the code in Chapter 7, you will notice C++ programmers do exactly the same.
+Nothing checks the indentation in pseudocode, but it makes the structure easy to see. Indent the steps inside an `IF` or a loop. C++ programmers do exactly the same, as you will see in Chapter 7.
 :::
 
 ## Flowcharts: algorithms you can see
@@ -216,7 +216,7 @@ Rules for clean flowcharts:
 - Exactly **one** Start and at least one End.
 - Flow normally goes **top to bottom**, left to right.
 - A decision diamond has **one way in and two ways out**, labelled *Yes* and *No* (or *True* and *False*).
-- Every process box has one arrow in and one arrow out.
+- Every process box has exactly one arrow out. Several arrows may lead into it, like the two arrows into `pay = bill - discount` above.
 - Keep text in the boxes short. Use the same variable names you will use in your code.
 
 :::brain
@@ -247,7 +247,7 @@ Here is a surprising fact. In 1966, two computer scientists, Corrado Böhm and G
 2. **Selection:** choose between paths based on a condition (`IF`).
 3. **Iteration:** repeat steps (loops such as `WHILE` and `FOR`).
 
-That's it. Every program you will ever write, from a calculator to a video game, is made from these three blocks combined in clever ways. This idea is the foundation of **structured programming**, and it is why this book spends whole chapters on decisions (Chapters 6 and 7) and loops (Chapter 8).
+Every program you will write, from a calculator to a video game, is built from these three blocks, nested and combined. This idea is the foundation of **structured programming**, and it is why this book spends whole chapters on decisions (Chapters 6 and 7) and loops (Chapter 8).
 
 ```flow
 flowchart LR
@@ -335,7 +335,7 @@ Writing machine code by hand is painful, so humans invented layers of languages:
 C++ is a **high-level language**, which means it is designed for humans to read and write. A special program called a **compiler** translates your C++ into machine code. You will meet the compiler properly in the next chapter.
 
 :::relax
-The pseudocode and flowcharts you learned here are not "beginner stuff" you will throw away. Experienced engineers still sketch flowcharts on whiteboards and write pseudocode in design documents. They are thinking tools, and you will use them for your whole career.
+The pseudocode and flowcharts you learned here are not "beginner stuff" you will throw away. Experienced engineers still sketch flowcharts on whiteboards and write pseudocode in design documents. They are thinking tools, and they stay useful long after you stop being a beginner.
 :::
 
 :::quiz
@@ -384,7 +384,7 @@ Uncle Ruwan wants to know how much change to give a customer.
 4. Draw the **flowchart**.
 5. **Trace** your algorithm with these two test cases: bill 1,250 and cash 2,000; bill 1,250 and cash 1,000.
 ---solution
-**1. IPO table**
+**1 and 2. IPO table**
 
 | Input | Process | Output |
 |---|---|---|

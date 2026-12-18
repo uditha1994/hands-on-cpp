@@ -474,7 +474,7 @@ bool withdraw(double &balance, double amount) {
     return true;
 }
 
-void showBalance(const double &balance) {
+void showBalance(double balance) {          //@ only reads it, and a double is small: pass by value
     cout << fixed << setprecision(2) << "Balance: Rs. " << balance << endl;
 }
 

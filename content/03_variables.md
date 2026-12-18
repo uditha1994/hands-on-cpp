@@ -52,7 +52,7 @@ int marks = 85;       //@ declared and initialised in one line
 double price = 230.50;
 char grade = 'A';
 bool inStock = true;
-string customer = "Fathima";  //@ needs <string>
+string customer = "Fathima";  //@ needs `<string>`
 ```
 
 You can declare several variables of the same type on one line:
@@ -149,7 +149,7 @@ double:    8 bytes
 - A single letter or symbol? **`char`**
 - A yes/no answer? **`bool`**
 - Names, words, sentences? **`string`**
-- Really huge whole numbers, like phone numbers stored as numbers or world population? **`long long`**
+- Really huge whole numbers, like the world population or a bank balance counted in cents? **`long long`**
 
 :::nodumb
 Q: Why not just use double for everything? It can hold whole numbers too.
@@ -161,7 +161,7 @@ A: No. A phone number like `0771234567` starts with 0, which an `int` would drop
 
 ## Whole numbers have limits
 
-An `int` uses 32 bits, so it can only hold about four billion different values. Half are negative. The exact limits are in `<climits>`:
+On typical systems an `int` uses 32 bits, so it can only hold about four billion different values. Half are negative. The exact limits are in `<climits>`:
 
 ```cpp run title=limits.cpp
 #include <iostream>
@@ -375,7 +375,7 @@ Beyond the rules, follow these **conventions**:
 | Loop counters | Short names are fine | `i`, `j`, `k` |
 | Booleans | Read like a yes/no question | `isPaid`, `hasStock`, `canDeliver` |
 
-Good names are the cheapest documentation in the world. Compare these:
+Good names are free documentation. Compare these:
 
 ```cpp nocheck
 double t = p * q * 1.18;                        // what is t? p? q?

@@ -12,7 +12,7 @@ Ruwan: Your checkout program is very nice. But it does one bill and then it stop
 
 Amaya: I could copy the code two hundred times...
 
-Nuwan: *(choking on his tea)* Please don't. Computers are very good at one thing above all: repetition. Let me show you **loops**.
+Nuwan: Please don't. Repetition is the one job computers do best. Let me show you **loops**.
 :::
 
 A **loop** repeats a block of code. Each repetition is called an **iteration**. Every loop needs three ingredients:
@@ -705,7 +705,7 @@ return 0;
 :::lab The Ruwan Stores daily cash-up
 At closing time, Uncle Ruwan enters every bill total from the day. Write a program that:
 
-1. Reads bill totals using a **sentinel loop** (a negative number ends input, so that a genuine Rs. 0 refund note can still be entered).
+1. Reads bill totals using a **sentinel loop**. A negative number ends input, so that a bill of Rs. 0, such as a cancelled sale, can still be entered.
 2. Rejects non-numeric input with the validation pattern, without counting it.
 3. At the end, prints: the number of bills, the total takings, the average bill, the largest bill and the smallest bill, all to two decimal places.
 4. Prints a special message if there were **no** bills (and does not divide by zero!).

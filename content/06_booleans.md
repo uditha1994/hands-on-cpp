@@ -15,7 +15,7 @@ Amaya: Okay... that is a lot of "if"s.
 Nuwan: Before you can write *if*, you need to write the *question*. Every question a computer asks has one of two answers: **true** or **false**. Today we learn how to ask good questions.
 :::
 
-In the next chapter you will write `if` statements that choose what to do. But an `if` is only as good as its **condition**. This chapter is about building conditions correctly, which is where most real-world logic bugs live.
+In the next chapter you will write `if` statements that choose what to do. But an `if` is only as good as its **condition**. This chapter is about building conditions correctly, which is where many real-world logic bugs live.
 
 ## Relational operators
 
@@ -330,7 +330,7 @@ int main() {
 false
 ```
 
-Because `itemsSold != 0` is false, C++ never evaluates `revenue / itemsSold`. If you swap the two halves, the division is attempted first, and with integer operands it would be a division by zero.
+Because `itemsSold != 0` is false, C++ never evaluates `revenue / itemsSold`. If you swap the two halves, the division is attempted first. Here `revenue` is a double, so you would quietly get a meaningless `nan`. With two integers it would be a division by zero, which is undefined behaviour.
 
 :::industry
 This pattern is called a **guard**: put the safety check on the left of `&&`, and the risky operation on the right. You will use it with arrays ("is the index valid **and** is the element positive?"), with files ("is the file open **and** does it contain data?") and with pointers ("is the pointer not null **and** does it point to a valid value?"). Order matters.
