@@ -390,7 +390,7 @@ int main() {
     int a[6] = {1, 2, 3, 4, 5, 6};
     int n = 6;
     for (int i = 0, j = n - 1; i < j; i++, j--) {   //@ i moves right, j moves left
-        swap(a[i], a[j]);                  //@ std::swap from <utility>
+        swap(a[i], a[j]);                  //@ std::swap from `<utility>`
     }
     for (int x : a) cout << x << " ";
     cout << endl;

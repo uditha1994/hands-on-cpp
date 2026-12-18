@@ -13,6 +13,7 @@ All notable changes to this book are recorded here. The format follows [Keep a C
 - Chapter 11: the array-reversal example used `left` and `right` as variable names, which hide the `std::left` and `std::right` manipulators.
 - Chapter 13: the opening story had Uncle Ruwan quoting "my nephew" to Nuwan as if he were someone else.
 - Chapter 17: the capstone now rejects product codes that contain a comma, which would corrupt the CSV file.
+- Chapters 3 and 11: margin notes lost the header names `<string>` and `<utility>`, because the build read them as HTML tags.
 - Smaller accuracy fixes: C++26 status, function signature versus header, `-Wall` coverage, string-from-number error, `class` versus `struct`.
 
 ### Changed

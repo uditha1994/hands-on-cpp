@@ -52,7 +52,7 @@ int marks = 85;       //@ declared and initialised in one line
 double price = 230.50;
 char grade = 'A';
 bool inStock = true;
-string customer = "Fathima";  //@ needs <string>
+string customer = "Fathima";  //@ needs `<string>`
 ```
 
 You can declare several variables of the same type on one line:
